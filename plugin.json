@@ -1,0 +1,10 @@
+{
+  "plugin": {
+	"name": "romdelete",
+	"description": "Delete or move aside the ROM archive for the running system",
+	"version": "1.3.0",
+	"author": "Lumo",
+	"type": "plugin",
+	"start": "true"
+  }
+}
