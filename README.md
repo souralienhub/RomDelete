@@ -5,7 +5,7 @@ RomDelete is a plugin for MAME 0.289 that allows the user to delete rom files fr
 
 HOW TO INSTALL:
 
-1- Unzip the "RomDelete.v1.3.0.(MAME.0.289)" file
+1- Unzip the "RomDelete.v1.3.0.(MAME.0.289).zip" file
 
 2- Copy the "romdelete" extracted folder to your MAME 0.289 plugins folder (it should look like this: _MAME 0.289\plugins\romdelete_
 
