@@ -1,6 +1,6 @@
 ## **WHAT IT IS:**
 
-RomDelete is a plugin for MAME 0.289 that allows the user to delete rom files from inside MAME's UI.
+RomDelete is a plugin for MAME 0.289 (tested on Windows) that allows the user to delete rom files from inside MAME's UI.
 
 
 
